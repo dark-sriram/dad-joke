@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loading</title>
+    <link rel="stylesheet" href="dadJoke.css">
+</head>
+<body>
+<div class="card">
+  <div class="card-skeleton" id="skeleton">
+    <div class="skeleton img"></div>
+    <div class="card-body">
+      <div class="skeleton title"></div>
+      <div class="skeleton text"></div>
+      <div class="skeleton text short"></div>
+    </div>
+  </div>
+
+  <div class="card-content hidden" id="content">
+    <img src="https://picsum.photos/300/180" />
+    <div class="card-body">
+      <h3 id="joke"></h3>
+      <p>HA HA HA HA </p>
+    </div>
+  </div>
+
+  <div id="button">
+    <button type="submit" id="refresh-button" onclick="dadJoke()">get random joke</button>
+  </div>
+</div>
+
+    <script src="dadJoke.js"></script>
+</body>
+
+</html>
